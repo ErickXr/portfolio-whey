@@ -29,6 +29,8 @@
   blockquote { background: #fff; border-left: 6px solid var(--vermelho); padding: 1.4rem 1.6rem; font-size: 1.2rem; }
   .galeria { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
   figure img { border-radius: 12px; border: 1px solid var(--linha); }
+  .video { margin-bottom: 1.6rem; }
+  .video video { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--linha); background: #000; }
   figcaption { color: var(--fraco); font-size: .95rem; margin-top: .5rem; }
   .celular { display: grid; grid-template-columns: minmax(0, 260px) 1fr; gap: 2.5rem; align-items: center; margin-top: 2rem; }
   .celular img { border-radius: 24px; border: 8px solid var(--tinta); }
@@ -70,6 +72,10 @@
 
 <section>
   <h2>O resultado</h2>
+  <figure class="video">
+    <video src="video/site.webm" poster="video/capa.webp" width="1280" height="720" controls muted loop playsinline preload="metadata" aria-label="Vídeo de 18 segundos rolando pelo site: troca de sabor, cartões, Monte seu shake e o whey caindo"></video>
+    <figcaption>18 segundos rolando pelo site.</figcaption>
+  </figure>
   <div class="galeria">
     <figure><img src="fotos/morango.webp" alt="Topo no sabor morango, com fundo vermelho" width="1200" height="750" loading="lazy"><figcaption>Trocar o sabor muda a cor do fundo inteiro.</figcaption></figure>
     <figure><img src="fotos/cartoes.webp" alt="Sete cartões coloridos com um pote em cada" width="1200" height="750" loading="lazy"><figcaption>O pote se multiplica e pousa nos sete sabores.</figcaption></figure>
