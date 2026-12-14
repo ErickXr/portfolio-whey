@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio — um site de produto feito com IA</title>
+<meta name="description" content="Como criei um site conceito de suplemento usando o Claude Code e uma skill: o pedido, o processo, os problemas e o resultado.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@1,800;1,900&display=swap" rel="stylesheet">
+<style>
+  :root { --fundo: #f4efea; --tinta: #1b1416; --fraco: #6b5f60; --marrom: #4e2412; --vermelho: #d5121f; --linha: #ddd3cc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--fundo); color: var(--tinta); font: 400 1.06rem/1.65 Barlow, system-ui, sans-serif; }
+  img { display: block; max-width: 100%; height: auto; }
+  h1, h2 { font-family: "Barlow Condensed", Impact, sans-serif; font-style: italic; font-weight: 900; text-transform: uppercase; line-height: .95; }
+  h1 { font-size: clamp(2.8rem, 8vw, 6rem); }
+  h2 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1.2rem; }
+  h3 { font-size: 1.15rem; line-height: 1.3; margin-bottom: .3rem; }
+  .miolo { width: min(1080px, 92vw); margin: 0 auto; }
+  header { background: var(--marrom); color: #fff; padding: 4.5rem 0 0; }
+  header p { max-width: 36rem; margin: 1.2rem 0 1.8rem; font-size: 1.2rem; }
+  .botao { display: inline-block; background: var(--vermelho); color: #fff; font-weight: 700; text-decoration: none; padding: .85rem 1.6rem; border-radius: 99px; }
+  .botao:hover, .botao:focus-visible { filter: brightness(1.15); }
+  .moldura { margin-top: 3rem; border-radius: 16px 16px 0 0; overflow: hidden; box-shadow: 0 -10px 50px rgba(0,0,0,.35); }
+  section { padding: 4.5rem 0 0; }
+  .passos { list-style: none; counter-reset: p; }
+  .passos li { counter-increment: p; display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; padding: 1.4rem 0; border-top: 1px solid var(--linha); }
+  .passos li::before { content: counter(p); font: italic 900 3rem/1 "Barlow Condensed", Impact, sans-serif; color: var(--vermelho); }
+  .passos p { color: var(--fraco); max-width: 40rem; }
+  blockquote { background: #fff; border-left: 6px solid var(--vermelho); padding: 1.4rem 1.6rem; font-size: 1.2rem; }
+  .galeria { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
+  figure img { border-radius: 12px; border: 1px solid var(--linha); }
+  figcaption { color: var(--fraco); font-size: .95rem; margin-top: .5rem; }
+  .celular { display: grid; grid-template-columns: minmax(0, 260px) 1fr; gap: 2.5rem; align-items: center; margin-top: 2rem; }
+  .celular img { border-radius: 24px; border: 8px solid var(--tinta); }
+  .divisao { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .divisao ul { padding-left: 1.2rem; }
+  footer { margin-top: 5rem; background: var(--tinta); color: #cfc4c2; padding: 3rem 0; font-size: .95rem; }
+  footer .botao { margin-bottom: 1.6rem; }
+  @media (max-width: 700px) { .galeria, .divisao, .celular { grid-template-columns: 1fr; } .celular img { max-width: 260px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="miolo">
+    <h1>Um site de produto<br>feito com IA</h1>
+    <p>Site conceito de um whey protein: eu dirigi, o Claude Code construiu, usando uma skill de sites de produto.</p>
+    <a class="botao" href="site/index.html">Abrir o site</a>
+    <div class="moldura"><img src="fotos/topo.webp" alt="Topo do site: pote de whey na frente da palavra WHEY gigante, em fundo marrom" width="1200" height="750"></div>
+  </div>
+</header>
+
+<main class="miolo">
+
+<section>
+  <h2>O pedido</h2>
+  <blockquote>“Cria um site conceito da DarkLab suplementos com as fotos reais da marca: o pote recortado na frente da palavra WHEY gigante, troca de sabor que muda a cor do fundo inteiro e o pote viajando até os cartões de sabores conforme eu rolo.”</blockquote>
+</section>
+
+<section>
+  <h2>Como foi</h2>
+  <ol class="passos">
+    <li><div><h3>Instalei uma skill</h3><p>A skill “Site de Produto”, de Enzo Barbatto (Sparo), ensina ao Claude um processo: entrevista, dados reais, referências, construção e verificação.</p></div></li>
+    <li><div><h3>Respondi a uma entrevista curta</h3><p>Escolhi os sabores em destaque, o momento de impacto (o pote se multiplica) e a interação (“Monte seu shake”). Também decidi não gastar com imagens geradas.</p></div></li>
+    <li><div><h3>Só dados e fotos reais</h3><p>Os potes foram recortados das fotos da loja oficial. Proteína, porção e ingredientes vêm do rótulo e da página do produto. Os ingredientes flutuantes são ilustrações.</p></div></li>
+    <li><div><h3>Animações em código</h3><p>O whey caindo no pote conforme a rolagem e o giro na abertura são desenhados no navegador. A ideia era usar vídeo de IA, mas a geração que tentei exigia plano pago.</p></div></li>
+    <li><div><h3>Conferência automática</h3><p>Um verificador rolou o site no computador e no celular, tirou fotos e procurou produto cortado, imagem quebrada e página vazando para o lado.</p></div></li>
+  </ol>
+</section>
+
+<section>
+  <h2>O resultado</h2>
+  <div class="galeria">
+    <figure><img src="fotos/morango.webp" alt="Topo no sabor morango, com fundo vermelho" width="1200" height="750" loading="lazy"><figcaption>Trocar o sabor muda a cor do fundo inteiro.</figcaption></figure>
+    <figure><img src="fotos/cartoes.webp" alt="Sete cartões coloridos com um pote em cada" width="1200" height="750" loading="lazy"><figcaption>O pote se multiplica e pousa nos sete sabores.</figcaption></figure>
+    <figure><img src="fotos/whey.webp" alt="Pó de chocolate caindo dentro do pote aberto" width="1200" height="750" loading="lazy"><figcaption>A rolagem faz o whey cair, e volta quando você sobe.</figcaption></figure>
+    <figure><img src="fotos/shake.webp" alt="Seção Monte seu shake, com coqueteleira" width="1200" height="750" loading="lazy"><figcaption>Monte seu shake: sabor e bebida.</figcaption></figure>
+  </div>
+  <div class="celular">
+    <img src="fotos/celular.webp" alt="O site em um celular" width="500" height="1082" loading="lazy">
+    <div><h3>No celular</h3><p>Cada seção ganha a sua própria composição, e o site continua completo para quem desliga as animações.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Quem fez o quê</h2>
+  <div class="divisao">
+    <div><h3>Eu</h3><ul><li>A ideia e o pedido</li><li>As escolhas de marca, sabores e efeitos</li><li>O orçamento e as aprovações</li></ul></div>
+    <div><h3>A IA (Claude Code + skill)</h3><ul><li>Pesquisa dos dados e fotos</li><li>Recorte das imagens</li><li>O código do site e das animações</li><li>Os testes</li></ul></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="miolo">
+    <a class="botao" href="site/index.html">Abrir o site</a>
+    <p>Projeto de estudo, não oficial. Sem vínculo com a Dark Lab. A marca e as fotos do produto pertencem aos seus donos.</p>
+  </div>
+</footer>
+
+</body>
+</html>

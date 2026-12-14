@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dark Lab 100% Whey — site conceito</title>
+  <meta name="description" content="100% Whey Protein 900g da Dark Lab em 7 sabores. Site conceito, não oficial.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,800;0,900;1,800;1,900&family=Caveat+Brush&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="preload" as="image" href="img/pote-chocolate.webp">
+</head>
+<body>
+
+<nav class="menu" aria-label="Principal">
+  <a class="marca" href="#topo"><img src="img/logo.svg" alt="Dark Lab" width="89" height="32"></a>
+  <div class="menu-links"><a href="#linha">Sabores</a><a href="#monte">Monte seu shake</a><a href="#destaque">Por dentro</a></div>
+  <a class="menu-selecao" href="#fecho">Sua seleção <b id="conta-selecao">0</b></a>
+  <a class="botao botao-acento" href="https://darklabsuplementos.com.br/products/whey-100-pote-900g-dark-lab" target="_blank" rel="noopener">Onde comprar</a>
+</nav>
+
+<main>
+
+<header class="topo" id="topo" data-variante="chocolate">
+  <div class="topo-fundo" aria-hidden="true">
+    <div class="topo-brilho"></div>
+    <div class="palavra">WHEY</div>
+    <div class="flutuantes ativo" data-v="chocolate"><div class="flut f1" style="--d:26"><img src="img/chocolate.svg" alt=""></div><div class="flut f2" style="--d:16"><img src="img/chocolate.svg" alt=""></div><div class="flut f3" style="--d:38"><img src="img/chocolate.svg" alt=""></div><div class="flut f4" style="--d:10"><img src="img/chocolate.svg" alt=""></div></div>
+    <div class="flutuantes" data-v="morango"><div class="flut f1" style="--d:26"><img src="img/morango.svg" alt=""></div><div class="flut f2" style="--d:16"><img src="img/morango.svg" alt=""></div><div class="flut f3" style="--d:38"><img src="img/morango.svg" alt=""></div><div class="flut f4" style="--d:10"><img src="img/morango.svg" alt=""></div></div>
+    <div class="flutuantes" data-v="baunilha"><div class="flut f1" style="--d:26"><img src="img/baunilha.svg" alt=""></div><div class="flut f2" style="--d:16"><img src="img/baunilha.svg" alt=""></div><div class="flut f3" style="--d:38"><img src="img/baunilha.svg" alt=""></div><div class="flut f4" style="--d:10"><img src="img/baunilha.svg" alt=""></div></div>
+    <div class="faixa-curva"></div>
+  </div>
+  <div class="vaga" id="vaga">
+    <div class="viajante" id="viajante">
+      <img class="produto ativo" data-v="chocolate" data-inteiro src="img/pote-chocolate.webp" alt="Pote de 100% Whey Dark Lab sabor Chocolate">
+      <img class="produto" data-v="morango" data-inteiro src="img/pote-morango.webp" alt="Pote de 100% Whey Dark Lab sabor Morango">
+      <img class="produto" data-v="baunilha" data-inteiro src="img/pote-baunilha.webp" alt="Pote de 100% Whey Dark Lab sabor Baunilha">
+    </div>
+  </div>
+  <div class="topo-texto">
+    <h1 class="rotulo">Dark Lab 100% Whey <span>· 900 g</span></h1>
+    <div class="variante-textos">
+      <div class="variante-texto ativo" data-v="chocolate"><p class="variante-nome">Chocolate <em>21 g de proteína</em></p><p class="variante-desc">Cacau em pó na receita. Dose de 30 g.</p></div>
+      <div class="variante-texto" data-v="morango"><p class="variante-nome">Morango <em>21 g de proteína</em></p><p class="variante-desc">O rosa do shake de sempre. Dose de 30 g.</p></div>
+      <div class="variante-texto" data-v="baunilha"><p class="variante-nome">Baunilha <em>21 g de proteína</em></p><p class="variante-desc">Suave, vai com tudo. Dose de 30 g.</p></div>
+    </div>
+    <div class="topo-acoes"><a class="botao botao-acento" href="https://darklabsuplementos.com.br/products/whey-100-pote-900g-dark-lab" target="_blank" rel="noopener">Onde comprar</a></div>
+  </div>
+  <div class="topo-lado">
+    <p class="lado-titulo">7 sabores <br>no pote de 900 g</p>
+    <div class="trocador" role="group" aria-label="Trocar o sabor em destaque">
+      <button type="button" data-v="chocolate" data-cor="#4E2412" data-cor-luz="#9A5428" aria-pressed="true" style="--cor:#4E2412"><img src="img/chocolate.svg" alt=""><span>Chocolate</span></button>
+      <button type="button" data-v="morango" data-cor="#A80F35" data-cor-luz="#EC4A68" aria-pressed="false" style="--cor:#A80F35"><img src="img/morango.svg" alt=""><span>Morango</span></button>
+      <button type="button" data-v="baunilha" data-cor="#8A5C07" data-cor-luz="#D9A22C" aria-pressed="false" style="--cor:#8A5C07"><img src="img/baunilha.svg" alt=""><span>Baunilha</span></button>
+    </div>
+  </div>
+</header>
+
+<section class="apresenta" id="apresenta">
+  <div class="parada" id="parada-1" data-parada>
+    <img class="produto ativo" data-v="chocolate" data-inteiro src="img/pote-chocolate.webp" alt="">
+    <img class="produto" data-v="morango" data-inteiro src="img/pote-morango.webp" alt="">
+    <img class="produto" data-v="baunilha" data-inteiro src="img/pote-baunilha.webp" alt="">
+    <img class="em-volta e1" src="img/dosador.svg" alt="" data-revela="crescer">
+    <img class="em-volta e2" src="img/shaker.svg" alt="" data-revela="crescer" data-atraso="120">
+  </div>
+  <div class="apresenta-texto">
+    <h2 class="titulo" data-letras>Um dosador. <em>21 g de proteína.</em></h2>
+    <p class="mao" data-revela="surgir" data-atraso="250">30 g, 200 ml, agitou, tomou</p>
+    <ul class="pontos">
+      <li data-revela="subir"><b>1</b><div><strong>Proteína do soro do leite</strong><span>Whey concentrado, 100% pura.</span></div></li>
+      <li data-revela="subir" data-atraso="120"><b>2</b><div><strong>Rápida absorção</strong><span>Como diz o rótulo.</span></div></li>
+      <li data-revela="subir" data-atraso="240"><b>3</b><div><strong>30 porções por pote</strong><span>900 g em doses de 30 g.</span></div></li>
+    </ul>
+    <p class="nota">Cookies &amp; Cream: 20 g de proteína por dose.</p>
+  </div>
+</section>
+
+<section class="linha" id="linha">
+  <div class="linha-topo">
+    <h2 class="titulo tinta" data-letras>Escolha o seu sabor</h2>
+    <p class="mao mao-escura" data-revela="surgir" data-atraso="250">são sete, qual é o seu?</p>
+  </div>
+  <div class="cartoes">
+    <article class="cartao" style="--cor:#4E2412" data-sabor="chocolate">
+      <div class="cartao-produto"><img src="img/pote-chocolate.webp" alt="Pote sabor Chocolate" data-inteiro><img class="solto" src="img/chocolate.svg" alt="" aria-hidden="true"></div>
+      <p class="cartao-linha">21 g proteína</p>
+      <h3>Chocolate</h3>
+      <p>Cacau em pó na receita.</p>
+      <button type="button" class="mais" data-item="Chocolate" aria-pressed="false" aria-label="Pôr Chocolate na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#A80F35" data-sabor="morango">
+      <div class="cartao-produto"><img src="img/pote-morango.webp" alt="Pote sabor Morango" data-inteiro><img class="solto" src="img/morango.svg" alt="" aria-hidden="true"></div>
+      <p class="cartao-linha">21 g proteína</p>
+      <h3>Morango</h3>
+      <p>O rosa do shake de sempre.</p>
+      <button type="button" class="mais" data-item="Morango" aria-pressed="false" aria-label="Pôr Morango na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#8A5C07" data-sabor="baunilha">
+      <div class="cartao-produto"><img src="img/pote-baunilha.webp" alt="Pote sabor Baunilha" data-inteiro><img class="solto" src="img/baunilha.svg" alt="" aria-hidden="true"></div>
+      <p class="cartao-linha">21 g proteína</p>
+      <h3>Baunilha</h3>
+      <p>Suave, vai com tudo.</p>
+      <button type="button" class="mais" data-item="Baunilha" aria-pressed="false" aria-label="Pôr Baunilha na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#24324E" data-sabor="cookies">
+      <div class="cartao-produto"><img src="img/pote-cookies.webp" alt="Pote sabor Cookies & Cream" data-inteiro><img class="solto" src="img/cookies.svg" alt="" aria-hidden="true"></div>
+      <p class="cartao-linha">20 g proteína</p>
+      <h3>Cookies & Cream</h3>
+      <p>Sabor de biscoito recheado.</p>
+      <button type="button" class="mais" data-item="Cookies & Cream" aria-pressed="false" aria-label="Pôr Cookies & Cream na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#5F3A22" data-sabor="cappuccino">
+      <div class="cartao-produto"><img src="img/pote-cappuccino.webp" alt="Pote sabor Cappuccino" data-inteiro><img class="solto" src="img/cappuccino.svg" alt="" aria-hidden="true"></div>
+      <p class="cartao-linha">21 g proteína</p>
+      <h3>Cappuccino</h3>
+      <p>Com gosto de café.</p>
+      <button type="button" class="mais" data-item="Cappuccino" aria-pressed="false" aria-label="Pôr Cappuccino na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#0B5F5C" data-sabor="coco">
+      <div class="cartao-produto"><img src="img/pote-coco.webp" alt="Pote sabor Coco" data-inteiro><img class="solto" src="img/coco.svg" alt="" aria-hidden="true"></div>
+      <p class="cartao-linha">21 g proteína</p>
+      <h3>Coco</h3>
+      <p>Refrescante e tropical.</p>
+      <button type="button" class="mais" data-item="Coco" aria-pressed="false" aria-label="Pôr Coco na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#7A3F68" data-sabor="gelato">
+      <div class="cartao-produto"><img src="img/pote-gelato.webp" alt="Pote sabor Gelato di Latte" data-inteiro><img class="solto" src="img/gelato.svg" alt="" aria-hidden="true"></div>
+      <p class="cartao-linha">21 g proteína</p>
+      <h3>Gelato di Latte</h3>
+      <p>Sabor de sorvete de leite.</p>
+      <button type="button" class="mais" data-item="Gelato di Latte" aria-pressed="false" aria-label="Pôr Gelato di Latte na seleção"></button>
+    </article>
+  </div>
+</section>
+
+<section class="monte" id="monte">
+  <div class="monte-palavra" aria-hidden="true"><span>SHAKE</span></div>
+  <div class="monte-grade">
+    <div class="monte-produto" id="monte-produto">
+      <img class="monte-pote" id="monte-pote" src="img/pote-chocolate.webp" alt="Pote do sabor escolhido" data-inteiro>
+      <div class="coqueteleira">
+        <svg viewBox="0 0 200 260" role="img" aria-label="Coqueteleira">
+          <clipPath id="copo"><path d="M32 66H168L154 244Q152 254 140 254H60Q48 254 46 244Z"/></clipPath>
+          <path d="M32 66H168L154 244Q152 254 140 254H60Q48 254 46 244Z" fill="#fff" opacity=".7"/>
+          <g clip-path="url(#copo)"><rect id="agua" x="0" y="0" width="200" height="260"/><rect id="liquido" x="0" y="0" width="200" height="260"/></g>
+          <path d="M32 66H168L154 244Q152 254 140 254H60Q48 254 46 244Z" fill="none" stroke="#17131a" stroke-width="5"/>
+          <g stroke="#17131a" stroke-width="3" opacity=".45"><path d="M46 110h22M48 142h14M51 174h22M53 206h14"/></g>
+          <rect x="22" y="36" width="156" height="34" rx="10" fill="#17131a"/><rect x="62" y="8" width="54" height="32" rx="9" fill="#17131a"/>
+        </svg>
+        <img class="po" id="po" src="img/dosador.svg" alt="">
+      </div>
+    </div>
+    <div class="monte-lado">
+      <h2 class="titulo tinta" data-letras>Monte seu shake</h2>
+      <p class="mao mao-escura" data-revela="surgir" data-atraso="250">escolha, e veja cair</p>
+      <p class="passo">1. O sabor</p>
+      <div class="opcoes sabores" role="group" aria-label="Sabor">
+        <button type="button" data-sabor="chocolate" data-nome="Chocolate" data-g="21" data-tom="#9A5428" aria-pressed="true"><img src="img/chocolate.svg" alt="">Chocolate</button>
+        <button type="button" data-sabor="morango" data-nome="Morango" data-g="21" data-tom="#EC4A68" aria-pressed="false"><img src="img/morango.svg" alt="">Morango</button>
+        <button type="button" data-sabor="baunilha" data-nome="Baunilha" data-g="21" data-tom="#D9A22C" aria-pressed="false"><img src="img/baunilha.svg" alt="">Baunilha</button>
+        <button type="button" data-sabor="cookies" data-nome="Cookies & Cream" data-g="20" data-tom="#5773A6" aria-pressed="false"><img src="img/cookies.svg" alt="">Cookies & Cream</button>
+        <button type="button" data-sabor="cappuccino" data-nome="Cappuccino" data-g="21" data-tom="#B47F55" aria-pressed="false"><img src="img/cappuccino.svg" alt="">Cappuccino</button>
+        <button type="button" data-sabor="coco" data-nome="Coco" data-g="21" data-tom="#27A79C" aria-pressed="false"><img src="img/coco.svg" alt="">Coco</button>
+        <button type="button" data-sabor="gelato" data-nome="Gelato di Latte" data-g="21" data-tom="#C07AAA" aria-pressed="false"><img src="img/gelato.svg" alt="">Gelato di Latte</button>
+      </div>
+      <p class="passo">2. No que bater (200 ml)</p>
+      <div class="opcoes bebidas" role="group" aria-label="Bebida">
+        <button type="button" data-bebida="água" data-cor-bebida="#bfe3f5" aria-pressed="true">Água</button>
+        <button type="button" data-bebida="leite" data-cor-bebida="#fbf7ee" aria-pressed="false">Leite</button>
+        <button type="button" data-bebida="sua bebida preferida" data-cor-bebida="#f6c65b" aria-pressed="false">Outra</button>
+      </div>
+      <p class="monte-resumo" aria-live="polite"><span>O seu:</span> <b id="monte-texto">30 g de Chocolate + 200 ml de água</b> <span id="monte-g">21 g de proteína do whey.</span></p>
+      <div class="monte-acoes"><button type="button" class="botao botao-escuro" id="monte-guardar">Pôr na seleção</button><button type="button" class="botao botao-fio-escuro" id="monte-bater">Bater de novo</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="destaque" id="destaque" data-presa data-telas="3.4" data-etapas="4">
+  <div class="palco">
+    <div class="destaque-miolo">
+      <div class="destaque-texto">
+        <p class="cartao-linha">100% Whey Protein</p>
+        <h2 class="titulo">O que tem <em>por dentro</em></h2>
+        <ul class="acende"><li>21 g de proteína*</li><li>4,2 g de BCAA</li><li>8,6 g de aminoácidos essenciais</li><li>Sem glúten</li></ul>
+        <p class="nota">Por dose de 30 g. *Cookies &amp; Cream: 20 g. Contém leite e derivados de soja. Contém lactose.</p>
+      </div>
+      <div class="destaque-produto"><img src="img/pote-chocolate.webp" alt="Pote sabor Chocolate" data-inteiro></div>
+    </div>
+  </div>
+</section>
+
+<section class="fecho" id="fecho">
+  <p class="selo-fecho" data-revela="surgir">Loja oficial da Dark Lab</p>
+  <h2 class="titulo" data-letras>Escolheu? <em>Vai no pote.</em></h2>
+  <div class="fecho-produtos">
+    <img src="img/pote-morango.webp" alt="Sabor Morango" data-revela="subir" data-inteiro>
+    <img src="img/pote-chocolate.webp" alt="Sabor Chocolate" data-revela="subir" data-atraso="140" data-inteiro>
+    <img src="img/pote-baunilha.webp" alt="Sabor Baunilha" data-revela="subir" data-atraso="280" data-inteiro>
+  </div>
+  <p class="fecho-selecao" id="fecho-selecao" aria-live="polite">Sua seleção está vazia. Toque no + de um sabor pra guardar.</p>
+  <div class="fecho-acoes"><a class="botao botao-acento" href="https://darklabsuplementos.com.br/products/whey-100-pote-900g-dark-lab" target="_blank" rel="noopener">Onde comprar</a><button type="button" class="botao botao-fio" id="copiar-selecao">Copiar minha seleção</button></div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-colunas">
+    <div><p class="marca"><img src="img/logo.svg" alt="Dark Lab" width="120" height="43"></p><p>100% Whey Protein, pote de 900 g.</p></div>
+    <div><h3>Sabores</h3><a href="#linha">Chocolate</a><a href="#linha">Morango</a><a href="#linha">Baunilha</a><a href="#linha">Cookies & Cream</a><a href="#linha">Cappuccino</a><a href="#linha">Coco</a><a href="#linha">Gelato di Latte</a></div>
+    <div><h3>Aviso</h3>
+      <p class="aviso">Site conceito feito para demonstração. Não é o site oficial da Dark Lab. Fotos do produto da loja oficial; ingredientes ilustrados.</p>
+      <p class="aviso">Este produto não é um medicamento. Não exceda a recomendação diária de consumo indicada na embalagem. Indicado para adultos com 19 anos ou mais.</p>
+    </div>
+  </div>
+  <div class="rodape-palavra" aria-hidden="true">DARK LAB</div>
+</footer>
+
+<div class="voo" id="voo" aria-hidden="true"><img data-sabor="chocolate" src="img/pote-chocolate.webp" alt=""><img data-sabor="morango" src="img/pote-morango.webp" alt=""><img data-sabor="baunilha" src="img/pote-baunilha.webp" alt=""><img data-sabor="cookies" src="img/pote-cookies.webp" alt=""><img data-sabor="cappuccino" src="img/pote-cappuccino.webp" alt=""><img data-sabor="coco" src="img/pote-coco.webp" alt=""><img data-sabor="gelato" src="img/pote-gelato.webp" alt=""></div>
+<div class="recado" id="recado" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+<script src="whey.js" defer></script>
+<script src="giro.js" defer></script>
+</body>
+</html>
